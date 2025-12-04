@@ -1,0 +1,73 @@
+#container{
+    width: 1000px;
+    margin: 0 auto;
+}
+
+h1{
+    font-family: sans-serif ; 
+    font-size: 28pt;
+}
+
+.classroom{
+    font-size: 20pt;
+    font-weight: bold;
+    color: rgb(15, 16, 122);
+}
+
+.about{
+    font-family: sans-serif;
+    font-size: 24pt;
+    border-left: 10px solid; 
+    border-color: rgb(168, 149, 255);
+    padding-left:  10px;
+}
+
+.aboutcontent{
+    line-height: 2em;
+}
+
+.pic{
+    margin-top: 50px;
+    margin-left: 275px;
+    margin-bottom: 50px;
+}
+
+.goodlink{
+    border-bottom: 8px dotted;
+    padding-bottom: 1px;
+}
+
+table{
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+table, th, td{
+    border: 1px solid cornflowerblue;
+}
+
+th, td{
+    padding: 10px;
+}
+
+.iconlist{
+    list-style: none;
+    padding-left: 0;
+    margin-left: 0;
+}
+
+.iconlist li{
+    position: relative;
+    padding-left: 28px;
+    line-height: 1.6;
+}
+
+.iconlist li::before{
+    content:"";
+    position: absolute;
+    left:0;
+    top: 0.4em;
+    width: 16px;
+    height: 16px;
+    background: url("102125.png") no-repeat center/contain;
+}
